@@ -18,7 +18,7 @@ This guide provides step-by-step instructions to set up a MongoDB replica set on
    ```bash
    sudo nano /etc/yum.repos.d/mongodb-org-4.2.repo
 
-
+ ```bash
 [mongodb-org-4.2]
 name=MongoDB Repository
 baseurl=https://repo.mongodb.org/yum/redhat/8/mongodb-org/4.2/x86_64/
@@ -27,9 +27,8 @@ enabled=1
 gpgkey=https://www.mongodb.org/static/pgp/server-4.2.asc
 
 
-Install MongoDB
+2. Install MongoDB
 Run the following command:
 
-bash
-
+ ```bash
 sudo dnf install -y mongodb-org
