@@ -25,11 +25,10 @@ This guide provides step-by-step instructions to set up a MongoDB replica set on
   gpgcheck=1
   enabled=1
   gpgkey=https://www.mongodb.org/static/pgp/server-4.2.asc
-   ```bash
+ 
 
 2. **Install MongoDB**
    Run the following command:
 
    ```bash
   sudo dnf install -y mongodb-org
-   ```bash
